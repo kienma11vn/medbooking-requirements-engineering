@@ -1,11 +1,11 @@
 blank_issues_enabled: false
 contact_links:
   - name: Xem Kanban Board
-    url: https://github.com/OWNER/medbook-requirements/projects/1
+    url: https://github.com/kienma11vn/medbook-requirements/projects/1
     about: Xem trạng thái các yêu cầu trên Kanban board
   - name: Xem Traceability Matrix
-    url: https://github.com/OWNER/medbook-requirements/blob/main/docs/traceability-matrix.md
+    url: https://github.com/kienma11vn/medbook-requirements/blob/main/docs/traceability-matrix.md
     about: Xem ma trận truy vết NEED - FEAT - UC - SUPL
   - name: Thảo luận quy trình RE
-    url: https://github.com/OWNER/medbook-requirements/discussions
+    url: https://github.com/kienma11vn/medbook-requirements/discussions
     about: Đặt câu hỏi về quy trình quản lý yêu cầu

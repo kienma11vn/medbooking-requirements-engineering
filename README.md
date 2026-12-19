@@ -33,6 +33,6 @@
 
 ### Liên kết nhanh
 - [Hướng dẫn thực hiện RE (GUIDE.md)](GUIDE.md)
-- [Kanban Board](https://github.com/OWNER/medbook-requirements/projects/1)
-- [Tạo Issue từ Template](https://github.com/OWNER/medbooking-requirements-engineering/issues/new/choose)
+- [Kanban Board](https://github.com/kienma11vn/medbook-requirements/projects/1)
+- [Tạo Issue từ Template](https://github.com/kienma11vn/medbooking-requirements-engineering/issues/new/choose)
 - [Traceability Matrix](docs/traceability-matrix.md)
