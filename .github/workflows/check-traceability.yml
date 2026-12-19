@@ -15,7 +15,9 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          set -euo pipefail
           echo "=== Kiểm tra UC không có FEAT ID ==="
-          gh issue list --repo "${{ github.repository }}" --label "use-case" --state all --limit 200 \
+          ORPHANS=$(gh issue list --repo "${{ github.repository }}" --label "use-case" --state all --limit 200 \
             --json number,title,body \
-            --jq '.[] | select((.body // "") | test("FEAT ID:\s*<!--"; "i") or ((.body // "") | test("FEAT ID:") | not)) | "UC #\(.number): \(.title)"'
+            --jq '.[] | select((.body // "") | (test("FEAT ID:[[:space:]]*<!--"; "i") or (test("FEAT ID:") | not))) | "UC #\(.number): \(.title)"')
+          echo "$ORPHANS"

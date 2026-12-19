@@ -1,4 +1,4 @@
-# Danh sách Issues mẫu khởi tạo (MedBook)
+# Danh sách Issues mẫu khởi tạo (MedBooking)
 
 1. `[FEAT] NEED-01: Đặt lịch khám trực tuyến nhanh chóng` — labels: `feature`, `NEED-01`, `P0-Critical`, `ready-for-dev` — milestone: `M1 - MVP`
 2. `[FEAT] NEED-02: Quản lý hồ sơ khám & nhắc hẹn` — labels: `feature`, `NEED-02`, `P1-High`, `needs-analysis` — milestone: `M2 - Core`

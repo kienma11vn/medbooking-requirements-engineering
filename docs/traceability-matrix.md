@@ -1,4 +1,4 @@
-# Traceability Matrix — MedBook
+# Traceability Matrix — MedBooking
 
 | REQ ID | NEED | FEAT | UC | SUPL | Milestone | Trạng thái | Ghi chú liên kết hai chiều |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
