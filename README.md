@@ -1,7 +1,7 @@
 # MedBooking - Hệ thống Quản lý Đặt lịch Khám bệnh trực tuyến
 
 ## Thông tin dự án
-- **Đề tài:** Hệ thống Quản lý Đặt lịch Khám bệnh trực tuyến (MedBook)
+- **Đề tài:** Hệ thống Quản lý Đặt lịch Khám bệnh trực tuyến
 - **Mục đích:** Phục vụ minh họa cho quá trình Requirements Engineering
 - **Thời gian dự kiến:** 6 tháng (3 Milestones: M1 - MVP, M2 - Core, M3 - Release)
 - **Quy mô team giả định:** 8 người (2 BA, 3 Dev, 2 QA, 1 PO/RE Lead)
